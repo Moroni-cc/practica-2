@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ec5b13;
+  --color-bg-light: #f8f6f6;
+  --color-bg-dark: #1a120e;
+  --color-card-dark: #2a1d17;
+  --color-input-dark: #36261e;
+
+  --font-sans: 'Public Sans', sans-serif;
+  --font-icons: 'Material Symbols Outlined';
+}
